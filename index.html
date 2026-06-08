@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Registration Form</h1>
+        
+        <div id="message"></div>
+        
+        <form id="form" method="POST" action="register.php">
+            <div class="field">
+                <label>Student Code:</label>
+                <input type="text" id="code" name="code" placeholder="STU001">
+            </div>
+
+            <div class="field">
+                <label>Name:</label>
+                <input type="text" id="name" name="name" placeholder="Your name">
+            </div>
+
+            <div class="field">
+                <label>Course:</label>
+                <select id="course" name="course">
+                    <option>Select Course</option>
+                    <option>Computer Science</option>
+                    <option>IT</option>
+                    <option>Engineering</option>
+                    <option>Business</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Other"> Other
+            </div>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Clear</button>
+        </form>
+
+        <p><a href="students.php">View Students</a></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
